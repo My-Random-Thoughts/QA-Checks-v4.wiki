@@ -1,8 +1,8 @@
 In order to create a new language translation:
 
 1. Pick the correct language and country codes from below to make up a language tag
-   - Pick the correct language code from the ISO639-1 list found here: [List_of_ISO_639-1_codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
-   - Pick the correct country code from the ISO3166-1 list found here: [ISO_3166-1_alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements)
+   - Pick the correct language code from the ISO639-1 list found here: [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+   - Pick the correct country code from the ISO3166-1 list found here: [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements)
 
    For example:
    - "en-GB" : English (United Kingdom)
