@@ -3,7 +3,7 @@ Please read the documentation, it does help.
 
 ### Getting Started
 I have written a quick start guide on how to start using the scripts, please read this first.
-[[Getting-Started-In-Your-Environment]]
+[[Quick Start Guide]]
 
 ### List Of Checks
 There are over 100 separate checks grouped into 9 different sections.
