@@ -15,7 +15,7 @@ There are three stages required to get you up and running.  The first one is the
 6. On this server, open an elevated PowerShell window and change to the script folder.
 
 7. Execute the script: `.\QA_v4.yy.mmdd.ps1 -ComputerName localhost`
-    > See this page for a full list of [[command line-options]]
+    > See this page for a full list of [[Command Line Arguments]]
 
 8. Wait for the scan to complete.  A progress bar shows the current status.
 
