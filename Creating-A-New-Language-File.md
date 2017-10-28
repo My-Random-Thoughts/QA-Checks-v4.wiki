@@ -4,10 +4,10 @@ In order to create a new language translation:
    - Pick the correct language code from the ISO639-1 list found here: [List_of_ISO_639-1_codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
    - Pick the correct country code from the ISO3166-1 list found here: [ISO_3166-1_alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements)
 
-     For example:
-     - "en-GB" : English (United Kingdom)
-     - "fr-FR" : Français (France)
-     - "de-DE" : Deutsche (Deutschland)
+   For example:
+   - "en-GB" : English (United Kingdom)
+   - "fr-FR" : Français (France)
+   - "de-DE" : Deutsche (Deutschland)
 
 2. Take a copy of the **EN-GB.INI** and **EN-GB-TOOL.INI** files (or any other language files that may exist) and rename it to suit your language and country as above.  *The file encoding format must be set as **UTF-8**.*
 
