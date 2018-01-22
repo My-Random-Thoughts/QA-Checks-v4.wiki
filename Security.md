@@ -17,3 +17,4 @@ These checks are all security related
 - [[sec-15-firewall-state|sec15]]
 - [[sec-16-open-ports|sec16]]
 - [[sec-17-smb1-disabled|sec17]]
+- [[sec-18-speculative-execution|sec18]]
