@@ -2,12 +2,10 @@
 Please read the documentation, it does help.
 
 ### Getting Started
-I have written a quick start guide on how to start using the scripts, please read this first.
-[[Quick Start Guide]]
+I have written a **[[quick start guide|Quick Start Guide]]** on how to start using the scripts, please read this first.
 
 ### List Of Checks
-There are over 100 separate checks grouped into 9 different sections.
-
+There are over 100 separate checks grouped into 10 different sections.
 Check them out starting from the [[sections]] page.
 
 ### Language Translations
