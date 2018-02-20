@@ -6,6 +6,7 @@ This is a list of the current check sections
 - [[Network|]]
 - [[Regional|]]
 - [[Security|]]
+- [[SQL|]]
 - [[System|]]
 - [[Tooling|]]
 - [[Virtual|]]
