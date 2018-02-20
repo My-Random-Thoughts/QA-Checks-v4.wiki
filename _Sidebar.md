@@ -10,7 +10,6 @@
 
 #### [[Check Sections|Sections]]
 - [[Accounts|]]
-- [[Compliance|]]
 - [[Drives|]]
 - [[HyperV-Host|]]
 - [[Network|]]
@@ -18,4 +17,5 @@
 - [[Security|]]
 - [[SQL|]]
 - [[System|]]
+- [[Tooling|]]
 - [[Virtual|]]
