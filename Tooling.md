@@ -12,3 +12,5 @@ These checks are to make sure the servers meet your tooling compliance targets
 - [[com-10-software-installed|com10]]
 - [[com-11-services-installed|com11]]
 - [[com-12-only-one-server-role|com12]]
+
+_Please note, these checks will be renamed to `tol-` at a later date_
