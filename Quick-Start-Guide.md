@@ -51,7 +51,7 @@ If you want to modify an existing configuration, select it here.
 16. Click **Import Settings** when you are ready.
  
 ### QASCT - Select required checks
-17. Using your HTML report from step 9 above, carefully choose which checks you believe are relevant to your environment.  For example, in the Compliance section there is more than one anti-virus check, only one should be active anything else will fail as not being installed.
+17. Using your HTML report from step 9 above, carefully choose which checks you believe are relevant to your environment.  For example, in the Compliance section (_now renamed to Tooling_) there is more than one anti-virus check, only one should be active anything else will fail as not being installed.
 
 ![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-2-300x263.png)
 
