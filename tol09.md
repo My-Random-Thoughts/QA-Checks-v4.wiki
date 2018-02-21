@@ -1,4 +1,4 @@
-﻿# com-09-trend-antivirus-installed (Enabled)
+﻿# tol-09-trend-antivirus-installed (Enabled)
 Check that Trend anti-virus is installed and virus definitions are up to date.
 
 ***
