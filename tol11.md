@@ -1,4 +1,4 @@
-﻿# com-11-services-installed (Enabled)
+﻿# tol-11-services-installed (Enabled)
 Check that a specific list of services exist on the target server.  The language specific friendly display name should be used.
 
 ***
