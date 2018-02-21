@@ -1,4 +1,4 @@
-﻿# com-01-mcafee-antivirus-installed (Enabled)
+﻿# tol-01-mcafee-antivirus-installed (Enabled)
 Check that McAfee anti-virus is installed and virus definitions are up to date.
 
 ***
