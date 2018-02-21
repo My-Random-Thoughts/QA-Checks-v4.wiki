@@ -1,4 +1,4 @@
-﻿# com-10-software-installed (Skip)
+﻿# tol-10-software-installed (Skip)
 Check to see if a list of software title are installed.
 
 ***
