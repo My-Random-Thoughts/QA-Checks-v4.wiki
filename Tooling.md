@@ -1,16 +1,14 @@
 These checks are to make sure the servers meet your tooling compliance targets
 
-- [[com-01-mcafee-antivirus-installed|com01]]
-- [[com-02-scom-monitoring-installed|com02]]
-- [[com-03-sccm-instaled|com03]]
-- [[com-04-netbackup-agent-installed|com04]]
-- [[com-05-last-patch-date|com05]]
-- [[com-06-wsus-server|com06]]
-- [[com-07-sentinel-agent-installed|com07]]
-- [[com-08-bladelogic-agent-installed|com08]]
-- [[com-09-trend-antivirus-installed|com09]]
-- [[com-10-software-installed|com10]]
-- [[com-11-services-installed|com11]]
-- [[com-12-only-one-server-role|com12]]
-
-_Please note, these checks will be renamed to `tol-` at a later date_
+- [[tol-01-mcafee-antivirus-installed|com01]]
+- [[tol-02-scom-monitoring-installed|com02]]
+- [[tol-03-sccm-instaled|com03]]
+- [[tol-04-netbackup-agent-installed|com04]]
+- [[tol-05-last-patch-date|com05]]
+- [[tol-06-wsus-server|com06]]
+- [[tol-07-sentinel-agent-installed|com07]]
+- [[tol-08-bladelogic-agent-installed|com08]]
+- [[tol-09-trend-antivirus-installed|com09]]
+- [[tol-10-software-installed|com10]]
+- [[tol-11-services-installed|com11]]
+- [[tol-12-only-one-server-role|com12]]
