@@ -1,4 +1,4 @@
-﻿# com-07-sentinel-agent-installed (Skip)
+﻿# tol-07-sentinel-agent-installed (Skip)
 Check sentinel monitoring agent is installed, and that the correct port is open to the management server.
 
 ***
