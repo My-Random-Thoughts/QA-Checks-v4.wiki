@@ -1,4 +1,4 @@
-﻿# com-04-netbackup-agent-installed (Enabled)
+﻿# tol-04-netbackup-agent-installed (Enabled)
 Check NetBackup agent is installed and that the correct port is open to the management server.  Only applies to physical servers, or virtual servers with a list of known software installed.
 
 ***
