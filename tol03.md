@@ -1,4 +1,4 @@
-﻿# com-03-sccm-installed (Enabled)
+﻿# tol-03-sccm-installed (Enabled)
 Check relevant SCCM agent process is running, and that the correct port is open to the management server.
 
 ***
