@@ -1,4 +1,4 @@
-﻿# com-08-bladelogic-agent-installed (Skip)
+﻿# tol-08-bladelogic-agent-installed (Skip)
 Check BladeLogic monitoring agent is installed, and that the correct port is listening.  Also check that the USERS.LOCAL file is configured correctly.
 
 ***
