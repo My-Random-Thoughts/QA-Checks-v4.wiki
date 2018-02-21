@@ -1,4 +1,4 @@
-﻿# com-05-last-patch-date (Enabled)
+﻿# tol-05-last-patch-date (Enabled)
 Check server is compliant with patch policy (must be patched to latest released patch level for this customer).  Check date of last patch and return WARNING if not within specified number of days, and FAIL if not within number of days *2.
 
 ***
