@@ -1,4 +1,4 @@
-﻿# com-02-scom-monitoring-installed (Enabled)
+﻿# tol-02-scom-monitoring-installed (Enabled)
 Check relevant monitoring tool agent is installed and that the correct port is open to the management server.
 
 ***
