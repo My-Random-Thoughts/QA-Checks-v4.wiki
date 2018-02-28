@@ -1,4 +1,4 @@
-﻿# tol-12-only-one-server-role (Enabled)
+﻿# tol-12-only-one-server-role (Disabled)
 Check that only one server role or feature is installed
 
 ***
