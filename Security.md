@@ -18,3 +18,4 @@ These checks are all security related
 - [[sec-16-open-ports|sec16]]
 - [[sec-17-smb1-disabled|sec17]]
 - [[sec-18-speculative-execution|sec18]]
+- [[sec-19-unquoted-service-paths|sec19]]
