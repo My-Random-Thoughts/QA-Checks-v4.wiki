@@ -19,4 +19,4 @@ These checks are all security related
 - [[sec-17-smb1-disabled|sec17]]
 - [[sec-18-speculative-execution|sec18]]
 - [[sec-19-unquoted-service-paths|sec19]]
-- [[sec-20-check-lmhash-security|sec-20]]
+- [[sec-20-check-lmhash-security|sec20]]
