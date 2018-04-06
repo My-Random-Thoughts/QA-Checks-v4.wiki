@@ -23,3 +23,4 @@ These checks are all system related
 - [[sys-21-gold-image|sys21]]
 - [[sys-22-all-ram-visible|sys22]]
 - [[sys-23-environment-variables|sys23]]
+- [[sys-24-search-for-a-file|sys24]]
