@@ -21,7 +21,7 @@ From a standard PowerShell window, run the tool by typing `.\QA-Settings-Configu
 # Page 1 - Introduction
 After a few seconds the following window will appear: 
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-1-300x263.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-1-300x263.png)
 
 ### Interface Language
 The tools language can be changed from the drop-down list at the top-right of the window.  If you do choose another language, the entire interface will change to use the new language.  There is no need to reload the tool.
@@ -50,7 +50,7 @@ The **Import Settings** button will take the selected settings and language file
 # Page 2 - Select Required Checks
 The second page shows all the available checks grouped into their sections.
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-2-300x263.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-2-300x263.png)
 
 Checks can be enabled or disabled as needed.  There are a number of checks that are disabled by default.  The currently selected check shows its description on the right hand side.
 
@@ -76,26 +76,26 @@ This means that if you have made any changes to the values on Page 3, they will 
 # Page 3 - QA Check Values
 This page is a little more complicated as it has a second row of tab pages.  Each page of this second row represents one of the sections that the checks are organised into.
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-3-300x263.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-3-300x263.png)
 
 Within each section page, all the settings for the selected checks are shown.  They are grouped by check name as several checks have different settings that can be configured. `ACC-07` for example has three options, as shown at the bottom of the above screen shot.
 
 ### Input Boxes
 Double-clicking on an entry will bring up an edit window specifically for the type of input required:
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-3-input-text-1-300x131.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-3-input-text-1-300x131.png)
  : Basic text input
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-3-input-dropdown-300x131.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-3-input-dropdown-300x131.png)
  : Drop down list
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-3-input-checkbox-300x229.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-3-input-checkbox-300x229.png)
  : Check boxes
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-3-input-text-multi-300x209.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-3-input-text-multi-300x209.png)
  : Large text input
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-3-input-list-300x209.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-3-input-list-300x209.png)
  : List of text input
 
 Note, that the last input form (List of text input) has an **Add** button that allows you to increase the number of input boxes if required.
@@ -107,7 +107,7 @@ Once you have completed configuring all the settings you need, click **Complete 
 # Page 4 - Generate QA Script
 Now that you have completed all your changes the last page is shown.
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-4-300x263.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-4-300x263.png)
  
 ### Compiled Script Name
 The compiled script name should be a meaningful name to help distinguish this settings file from any others.  It could represent a particular customer (Acme) or environment (DEV, TEST, LIVE).  There is a 12 character limit.
@@ -132,24 +132,24 @@ There are several additional options that can be configured; however the default
 Clicking the **Additional Options** button brings up the following windows:
 
 ### Scanning
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-4-add-1-300x227.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-4-add-1-300x227.png)
 
 Specify how long each check has to run before it fails with a timeout message.  The default is 60 seconds.
 
 Specify how many checks to run concurrently.  This only applies to local server scanning.  The default is 5 checks.
 
 ### Reports
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-4-add-2-300x227.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-4-add-2-300x227.png)
 
 Specify the default location for where the HTML, CSV and XML reports are saved.  This is also the location for any check generated files.  For example, SYS-05 saves system event log entries and will store them in a sub-folder under this one.
 
 ### WinRM
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-4-add-3-300x227.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-4-add-3-300x227.png)
 
 This page allows you to specify that remote scanning of servers should use a SSL connection for WinRM.  You can also specify a custom port number if required.  The default is HTTP and 5985.
 
 ### Modules
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-4-add-4-300x227.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-4-add-4-300x227.png)
 
 If one or more custom checks rely on specific PowerShell modules, you can specify them here.  If the specified modules do not exist on the scanned server, the entire scan is cancelled.
 
