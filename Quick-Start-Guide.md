@@ -35,7 +35,7 @@ We will be using the QA Settings Configuration Tool (QASCT) to complete this sta
 
 11. After a few seconds the following window will appear: 
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-1-300x263.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-1-300x263.png)
 
 Note: If you want to use this tool in a different language, choose one from the drop-down list at the top-right of the window.  *More languages are coming - can you help with translations?*
 
@@ -53,7 +53,7 @@ If you want to modify an existing configuration, select it here.
 ### QASCT - Select required checks
 17. Using your HTML report from step 9 above, carefully choose which checks you believe are relevant to your environment.  For example, in the Compliance section (_now renamed to Tooling_) there is more than one anti-virus check, only one should be active anything else will fail as not being installed.
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-2-300x263.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-2-300x263.png)
 
 18. Once you have selected all the checks you want to use, click **Set Values >** to move onto the next page.
 
@@ -66,7 +66,7 @@ Using the account example from above, your HTML report may have failed the first
  
 19. Select the correct section page from the second row of tabs.
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-3-300x263.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-3-300x263.png)
 
 20. Locate the correct check from the group headers (not all checks will have an entry).
 
@@ -85,7 +85,7 @@ Now that you have completed all the changes required, the last page is shown.  T
 
 25. Enter a short 12-character name for this configuration file.  It should be meaningful to you.  It could represent a particular customer name (ACME) or environment (DEV, TEST, LIVE)
 
-![](https://myrandomthoughts.co.uk/wp-content/uploads/2017/10/qav4-wizard-4-300x263.png)
+![](https://github.com/My-Random-Thoughts/QA-Checks-v4/blob/master/_images/qav4-wizard-4-300x263.png)
 
 26. Also enter a name to show at the top of the HTML report.  The default is set to “Acme”.
 
